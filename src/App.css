@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #14151a;
+  color: #f2f2f2;
+}
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  text-align: center;
+}
+.screen {
+  margin: 16px auto 28px;
+  padding: 8px;
+  background: linear-gradient(#555, #2a2a2a);
+  border-radius: 40px 40px 6px 6px;
+  letter-spacing: 6px;
+  font-size: 12px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.row-label {
+  width: 90px;
+  text-align: left;
+  font-weight: 600;
+}
+.row-label small {
+  display: block;
+  color: #f5b942;
+}
+.seats {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.seat {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2e7d32; /* available = green */
+  border-radius: 6px 6px 3px 3px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.seat input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  margin: 0;
+}
+.seat.taken {
+  background: #c62828; /* selected = red */
+}
+.summary {
+  margin-top: 28px;
+  padding: 16px;
+  background: #1f2128;
+  border-radius: 10px;
+}
+.summary h2 {
+  margin: 8px 0 0;
+  color: #f5b942;
+}
